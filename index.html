@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Typing Speed Test</h1>
+
+    <div id="sentence-box" class="sentence-box" aria-live="polite"></div>
+
+    <input
+      type="text"
+      id="typing-input"
+      class="typing-input"
+      placeholder="Start typing here to begin the timer..."
+      autocomplete="off"
+      autocorrect="off"
+      autocapitalize="off"
+      spellcheck="false"
+    />
+
+    <div id="results" class="results hidden">
+      <div class="stat">
+        <span class="stat-label">WPM</span>
+        <span id="wpm-value" class="stat-value">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Accuracy</span>
+        <span id="accuracy-value" class="stat-value">0%</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Time</span>
+        <span id="time-value" class="stat-value">0.0s</span>
+      </div>
+    </div>
+
+    <button type="button" id="restart-btn" class="restart-btn">Restart</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
