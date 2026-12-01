@@ -3,44 +3,56 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Typing Speed Test</title>
+  <title>Typing Speed Test — AXON</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <h1>Typing Speed Test</h1>
+  <canvas id="axon-canvas" aria-hidden="true"></canvas>
 
-    <div id="sentence-box" class="sentence-box" aria-live="polite"></div>
+  <main class="stage">
+    <section id="typing-panel" class="glass-panel" aria-label="Typing Speed Test">
+      <header class="panel-header">
+        <span class="eyebrow">AXON // KEYSTROKE TELEMETRY</span>
+        <h1>Typing Speed Test</h1>
+      </header>
 
-    <input
-      type="text"
-      id="typing-input"
-      class="typing-input"
-      placeholder="Start typing here to begin the timer..."
-      autocomplete="off"
-      autocorrect="off"
-      autocapitalize="off"
-      spellcheck="false"
-    />
+      <div id="sentence-box" class="sentence-box" aria-live="polite"></div>
 
-    <div id="results" class="results hidden">
-      <div class="stat">
-        <span class="stat-label">WPM</span>
-        <span id="wpm-value" class="stat-value">0</span>
+      <div class="input-wrap">
+        <label for="typing-input" class="input-label">TYPE THE SEQUENCE ABOVE</label>
+        <input
+          type="text"
+          id="typing-input"
+          class="typing-input"
+          placeholder="Timer starts on your first keystroke..."
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+        />
       </div>
-      <div class="stat">
-        <span class="stat-label">Accuracy</span>
-        <span id="accuracy-value" class="stat-value">0%</span>
-      </div>
-      <div class="stat">
-        <span class="stat-label">Time</span>
-        <span id="time-value" class="stat-value">0.0s</span>
-      </div>
-    </div>
 
-    <button type="button" id="restart-btn" class="restart-btn">Restart</button>
+      <div id="results" class="results hidden" aria-live="polite">
+        <div class="stat">
+          <span class="stat-label">WPM</span>
+          <span id="wpm-value" class="stat-value">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">ACCURACY</span>
+          <span id="accuracy-value" class="stat-value">0%</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">TIME TAKEN</span>
+          <span id="time-value" class="stat-value">0.0s</span>
+        </div>
+      </div>
+
+      <footer class="panel-footer">
+        <button type="button" id="restart-btn" class="restart-btn">RESTART TEST</button>
+      </footer>
+    </section>
   </main>
 
-  <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>
