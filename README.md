@@ -6,8 +6,6 @@
 
 A dark, glassmorphic **typing speed test** layered over a live GPU particle cloud — an AXON-style three.js simulation of ~131,000 particles shaped into a sculpted ring form, stirred in real time by a GPU fluid simulation. The background doesn't just sit there: **it reacts to your typing.**
 
-Part of my daily mini-project streak (Day 5) and the **1000 Projects** ladder.
-
 ## ✨ Features
 
 - **Live WPM + accuracy** — timer starts on your first keystroke; results land the moment you finish the sentence
